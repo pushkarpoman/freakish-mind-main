@@ -1,0 +1,493 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+*{
+  font-family: "gilroy";
+}
+
+
+html{
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+#page1{
+  height: 105vh;
+  width: 100%;
+  background-color: #111111;
+  position: relative;
+
+}
+
+
+#nav{
+  width: 100%;
+  padding: 34px 60px;
+  display: flex; 
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+
+#nav>h4{
+   font-weight: 500;
+   text-transform: uppercase;
+   font-size: 1.1vw;
+}
+
+
+
+#mnav{
+  display: flex;
+  gap: 60px;
+  background-color: #191919;
+  padding: 20px 30px;
+  border-radius: 35px;
+}
+
+#mnav>a{
+  text-decoration: none;
+  color: white;
+  position: relative;
+  font-size: .9vw;
+}
+
+
+#mnav>a::after{
+  content: "";
+  position: absolute;
+  top: 170%;
+  left:50%;
+  transform: translateX(-50%);
+  width: 30px;
+  background-color:#d5f902 ;
+  height: 3px;
+  display: none;
+
+  
+}
+
+
+#mnav>a:hover::after{
+  display: block;
+
+
+}
+
+
+#mnav>a:hover{
+  color: #d5f902;
+  transition: all .5s ease;
+}
+
+
+#rnav{
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  justify-content: center;
+}
+
+#rnav>i{
+  font-size: 1.2vw;
+}
+
+#rnav>button{
+  background-color: transparent;
+  padding: 15px 20px;
+  outline: none;
+  border-radius: 30px;
+  border: 1px solid #d5f902;
+  color: white;
+  font-size: .8vw;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+ 
+}
+
+
+#rnav>button::after{
+  content: "";
+  height: 200px;
+  width: 200px;
+  background-color:#d5f902 ;
+  position: absolute;
+  border-radius: 50%;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: all 1s ease;
+}
+
+
+#rnav>button:hover::after{
+  top: -50%;
+    transform: all 1s ease;
+    z-index: -1;
+}
+
+#rnav>button:hover{
+  color: black;
+  z-index: 11;
+  font-weight: 500;
+}
+
+
+
+
+
+/* page1 main hading css styling  */
+
+#main-heading>h1:nth-child(1){
+font-weight: 500;
+color: white;
+text-align: center;
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 4vw;
+padding-top: 40px;
+}
+
+
+#main-heading img{
+  width: 90px;
+}
+
+
+#main-heading>h1:nth-child(2){
+  text-align: center;
+  color: white;
+  font-weight: 600;
+  font-size: 3.8vw;
+}
+
+
+
+
+
+
+
+/* images css styling  */
+
+#images-container{
+  padding: 34px 60px;
+  display: flex;
+  justify-content:space-between ;
+  align-items: flex-start;
+}
+
+
+
+.img1-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+}
+
+
+#dabba{
+  height: 240px;
+  width: 240px;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+    border-top: 2px solid #d4f9027c;
+  transform: rotate(-40deg);
+}
+
+
+#gola1{
+  height: 190px;
+  width: 190px;
+  border-radius: 50%;
+  background-color: #171717;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+    transform: rotate(40deg);
+
+}
+
+#gola1>img{
+  width: 150px;
+}
+
+
+.img1-container> p{
+  color: white;
+  width: 200px;
+  justify-content: center;
+}
+
+
+
+
+.img3-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* background-color: red; */
+}
+
+#d1>h1{
+  font-weight: 500;
+  font-size: 2.6vw;
+  color: white;
+}
+
+#d1>h6{
+  font-size: .9vw;
+  font-weight: 100;
+  text-align: center;
+}
+
+
+.img3-container>img{
+  width: 140px;
+  margin-top: 30px;
+}
+
+
+
+
+
+
+/* page2 css styling  */
+
+#page2{
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  background-color: #000000;
+    font-family: "Quicksand", sans-serif;
+    padding: 4vw 4.6vw 0vw 4.6vw;
+    overflow-x: hidden;
+    overflow-y: auto;
+  
+}
+
+
+#top-section{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+
+
+.left-section>h6{
+  color: #d5f902;
+  font-size: 1.2vw;
+  font-weight: 100;
+}
+
+.left-section>h1{
+  color: white;
+  font-size: 2.3vw;
+  font-weight: 500;
+  margin-top: 15px;
+}
+
+.middle-section{
+  width: 350px;
+
+}
+
+.middle-section>p{
+  color: white;
+  line-height: 30px;
+}
+
+
+
+
+
+
+
+/* cards css styling  */
+
+
+
+
+.card1,.card2,.card3{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+
+
+.inner{
+  width: 315px;
+  height: 400px;
+  background-color: #8c01fa;
+  border-radius: 20px;
+  clip-path: path('M 130 0 L 0 0 L 0 360 Q 0 350 10 350 L 138 350 Q 148 350 148 360 L 148 400 L 315 400 L 315 60 Q 310 55 305 54 L 183 52 L 130 0 Z');
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+
+
+.inner>img{
+  width: 370px;
+  height: 370px;
+  object-fit: cover;
+  position: absolute;
+  bottom: 0;
+}
+
+
+
+.inner2{
+    background-color: #d5f902;
+}
+
+
+.inner3{
+  background-color:#F96a02 ;
+}
+
+.card1>img,.card3>img{
+  position: absolute;
+  width: 300px;
+  left: -105px;
+  top: 30px;
+}
+
+.card2>img{
+  width: 150px;
+  position: absolute;
+  top: 50px;
+  left: -30px;
+}
+
+
+
+#data{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: 30px;
+  left: 23px;
+
+}
+
+
+
+
+#data>img{
+  width: 30px;
+}
+
+#data>h6{
+  font-size: .9vw;
+  color: white;
+  font-weight: 100;
+  
+}
+
+
+
+.card>h6{
+  color: white;
+  position: absolute;
+  top: 25px;
+  right: 35px;
+  font-size: 1vw;
+  font-weight: 100;
+}
+
+
+
+
+
+
+
+#buttom-card-section{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  padding: 4.5vw 0px;
+}
+
+.card{
+  height: 460px;
+  width: 375px;
+  background-color: #1B1C1E;
+  border-radius: 20px;
+  border: 3px solid #2e2e2e;
+}
+
+
+#buttom-card-section button{
+  padding: 18px 40px;
+  background-color: #101112;
+  color: white;
+  font-size: .8vw;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: none;
+  border-radius: 13px;
+}
+
+
+
+#card-1-container >  button{
+  box-shadow: 2px 2px 2px 1px #8c01fa;
+}
+
+#card-2-container >  button{
+  box-shadow: 2px 2px 2px 1px #D5f903;
+}
+
+#card-3-container >  button{
+  box-shadow: 2px 2px 2px 1px #F96a02;
+}
+
+
+
+
+
+#animatecursor1{
+  position: absolute;
+  height: 250px;
+  left: 350px;
+  top: 250px;
+  transform: rotate(-45deg);
+  z-index: 11111;
+}
+
+
+#animatecursor2{
+  z-index: 1111;
+    position: absolute;
+  height: 150px;
+  left: 500px;
+  top: 120px;
+  transform: rotate(-30deg);
+}
+
+
+
